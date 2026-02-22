@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
 })
 
 app.get("/twitter",(req,res) => {
-  res.send("hello you are on twitter 1")
+  res.send("hello you are on twitter 12")
 })
 
 app.get("/login",(req,res)=>{
